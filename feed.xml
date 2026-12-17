@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lunchFeed>
-  <date>16.12.2026</date>
-  <day>Keskiviikko</day>
+  <date>17.12.2026</date>
+  <day>Torstai</day>
   <restaurant>
     <name>Makiata</name>
     <hours>11:00–13:00</hours>
@@ -13,8 +13,8 @@
     <name>Bistro Telakka</name>
     <hours>11:00–14:00</hours>
     <price name='Buffet'>13,70€</price>
-    <menu><![CDATA[• Jouluinen buffet  
-• Kinkkua, porkkana-, lanttu ja perunalaatikkoa jne.  
+    <menu><![CDATA[• Naudan jauhelihapihvejä, pippurikastiketta ja annanperunaa L, G  
+• Tofu-kukkakaalicurry ja riisiä VEG  
 ]]></menu>
   </restaurant>
   <restaurant>
