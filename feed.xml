@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lunchFeed>
-  <date>17.12.2026</date>
-  <day>Torstai</day>
+  <date>18.12.2026</date>
+  <day>Perjantai</day>
   <restaurant>
     <name>Makiata</name>
     <hours>11:00–13:00</hours>
@@ -13,8 +13,9 @@
     <name>Bistro Telakka</name>
     <hours>11:00–14:00</hours>
     <price name='Buffet'>13,70€</price>
-    <menu><![CDATA[• Naudan jauhelihapihvejä, pippurikastiketta ja annanperunaa L, G  
-• Tofu-kukkakaalicurry ja riisiä VEG  
+    <menu><![CDATA[• Chipotlemarinoitua ylikypsää härkää(EU) ja paahdettua kanaa L,G  
+• Chili Sin Carne VEG  
+• Riisiä, Pico de gallo salsaa, cheddarjuustoa  
 ]]></menu>
   </restaurant>
   <restaurant>
