@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lunchFeed>
-  <date>22.12.2026</date>
-  <day>Tiistai</day>
+  <date>23.12.2026</date>
+  <day>Keskiviikko</day>
   <restaurant>
     <name>Makiata</name>
     <hours>11:00–13:00</hours>
@@ -13,8 +13,9 @@
     <name>Bistro Telakka</name>
     <hours>11:00–14:00</hours>
     <price name='Buffet'>13,70€</price>
-    <menu><![CDATA[• Ylikypsää häränniskaa paistiliemessä ja timjamiperunaa L, G  
-• Kasvispihvejä ja inkivääri-chilikastiketta VEG  
+    <menu><![CDATA[• Bistro suljettu 23.12.2026- 6.1.2027  
+• Hyvää Joulua ja onnellista Uuttavuotta.  
+• Avaamme taas 7.1.2027  
 ]]></menu>
   </restaurant>
   <restaurant>
